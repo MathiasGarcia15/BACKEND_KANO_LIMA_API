@@ -1,0 +1,5 @@
+[phases.build]
+cmds = ["./mvnw clean package -DskipTests -Dmaven.test.skip=true -Pproduction"]
+
+[start]
+cmd = "java -Dserver.port=$PORT -jar target/*.jar"
